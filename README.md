@@ -24,8 +24,6 @@ git clone https://github.com/LjxStar/exam-question-explainer-skill.git \
   ~/.dsh/skills/exam-question-explainer-skill
 ```
 
-> 将 `<your-name>` 替换为你的 GitHub 用户名。仓库根目录就是技能目录，包含 `SKILL.md`。
-
 安装后，直接发送题目截图/文本并提出整理要求即可触发：
 
 - `把这 3 张截图整理成题目汇总，冲突不用问我，直接给正确答案。`
